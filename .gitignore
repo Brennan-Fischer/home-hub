@@ -1,0 +1,4 @@
+uploads/
+.idea
+.env
+tests/photos
